@@ -17,7 +17,7 @@ import { LordIcon } from '@lordicon/react';
 [Browse animated icons](https://lordicon.com/icons) · [Documentation](https://lordicon.com/docs/react) · [UI Components](https://components.lordicon.com/)
 
 
-## Install
+## Installation
 
 ```sh
 npm install @lordicon/react
@@ -25,7 +25,7 @@ npm install @lordicon/react
 
 React 19 is required. On React 18, stay on `@lordicon/react` 1.x.
 
-## Your first icon
+## Quick Start
 
 Pick an icon on [lordicon.com](https://lordicon.com/), give it your style and colours there,
 and download it as Lottie JSON. Put the file with your app's static files (`public/` in most
@@ -39,7 +39,7 @@ it the icon's default plays. lordicon.com shows the states of each icon.
 <LordIcon src="/icons/coins.json" trigger="loop" state="loop-spin" />
 ```
 
-## Triggers
+## Animation Triggers
 
 A trigger is what plays the icon. Options go in parentheses: `loop(1000)` waits a second
 between rounds.
@@ -60,7 +60,7 @@ The target is the icon itself, unless `target` names another element: the button
 say. Every option of every trigger:
 [the element's README](https://www.npmjs.com/package/@lordicon/element#triggers).
 
-## Size
+## Icon Size
 
 An icon is 32 × 32 by default. Set `width` and `height` as on any element: with `className`,
 `style` or your CSS. `1em` sizes it like the text around it, as icon sets do.
@@ -116,7 +116,7 @@ Accessible components carry this state already: `aria-pressed` on toggles, `aria
 disclosures, accordions and menus, as Radix, shadcn/ui, Headless UI and React Aria set them.
 Put the icon inside, with `trigger="follow(aria-expanded)"` and `target="button"`.
 
-## Ref and events
+## Refs and Events
 
 ```tsx
 import { LordIcon, type LordIconElement } from '@lordicon/react';
@@ -137,7 +137,7 @@ await icon.current?.play({ state: 'in-reveal' }); // true once played to the end
 The ref is the element: `play()`, `pause()`, `stop()`, `seek()`, `load()`, `readyPromise`,
 `states` and `player`. Events: `onReady`, `onComplete`, `onError`, `onState`, `onTrigger`.
 
-## Placeholder and server rendering
+## Placeholder and Server Rendering
 
 Children show until the icon is ready: a still of the icon, say, downloaded from lordicon.com
 as SVG, in the same size.
@@ -196,7 +196,7 @@ class DoubleClick extends BaseTrigger {
 defineElement({ triggers: { 'double-click': DoubleClick } });
 ```
 
-## The element underneath
+## Under the Hood: Lordicon Web Player
 
 `<LordIcon>` renders `<lord-icon>` and hands it its props, so the element's
 [README](https://www.npmjs.com/package/@lordicon/element) and
@@ -231,4 +231,6 @@ npm run build      # dist/: the package and its type declarations
 
 ## License
 
-MIT
+The Lordicon React player is open-source and licensed under the [MIT License](./LICENSE.md).
+
+Lordicon icon assets are subject to separate [Lordicon licensing terms](https://lordicon.com/docs/licenses).
