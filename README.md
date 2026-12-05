@@ -1,16 +1,21 @@
-# Lordicon React
+# Animated Icons for React & Next.js | Lordicon
 
-`<LordIcon>` puts an animated [Lordicon](https://lordicon.com/) icon in a React app; its props
-say when it plays. It is a thin React layer over the
-[`<lord-icon>`](https://www.npmjs.com/package/@lordicon/element) element, which does the work:
-triggers, states, loading, reduced motion. This README covers what you need in React; the
-element's README is the full reference, and its examples apply here too. For the web.
+Bring handcrafted animated icons to your React web applications.
+
+The official [Lordicon](https://lordicon.com/) React player makes it easy to integrate, customize and control animated Lottie icons using a single `<LordIcon>` component.
+
+Built on top of the Lordicon Web Player, it supports React 19 and popular frameworks such as Next.js, Vite and React Router, including server-side rendering.
+
+Create expressive web interfaces with interactive navigation, animated buttons, toggles, loading indicators and micro-interactions that respond to your application's state.
 
 ```tsx
 import { LordIcon } from '@lordicon/react';
 
 <LordIcon src="/icons/lock.json" trigger="hover" />;
 ```
+
+[Browse animated icons](https://lordicon.com/icons) · [Documentation](https://lordicon.com/docs/react) · [UI Components](https://components.lordicon.com/)
+
 
 ## Install
 
