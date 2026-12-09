@@ -1,3 +1,10 @@
+<a href="https://lordicon.com/docs/react?utm_source=github&utm_medium=readme&utm_campaign=react&utm_content=repo-banner">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".github/assets/lordicon-react-banner-dark.gif">
+        <img src=".github/assets/lordicon-react-banner-light.gif" width="100%" alt="Lordicon for React: animated icons for React and Next.js">
+    </picture>
+</a>
+
 # Animated Icons for React & Next.js | Lordicon
 
 Bring handcrafted animated icons to your React web applications.
