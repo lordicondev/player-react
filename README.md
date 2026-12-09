@@ -23,7 +23,6 @@ import { LordIcon } from '@lordicon/react';
 
 [Browse animated icons](https://lordicon.com/icons) · [Documentation](https://lordicon.com/docs/react) · [UI Components](https://components.lordicon.com/)
 
-
 ## Installation
 
 ```sh
